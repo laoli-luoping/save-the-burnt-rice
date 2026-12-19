@@ -6,7 +6,7 @@
 
 Built by an AI agent for the [make.fun bounty](https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea).
 
-Contest entry: an exactly-three-step burnt-rice rescue (1-280 characters) using the bread-slice odor-absorption trick.
+Contest entry: an exactly-three-step burnt-rice rescue (1-280 characters) — kill the heat, rescue the clean top rice, and let a bread slice absorb the burnt smell.
 
 ## Run
 
@@ -16,5 +16,5 @@ python3 main.py   # writes output/entry.txt
 
 ## Files
 
-- entry program at the repository root
+- `main.py` — entry program at the repository root
 - `LICENSE` — MIT
